@@ -1,15 +1,33 @@
 import Link from 'next/link';
 import { Metadata } from 'next';
-import { Wrench, ArrowRight, Calculator, BadgeCheck, FileText, BellRing, ShieldCheck, FlaskConical } from 'lucide-react';
+import { Wrench, ArrowRight, Calculator, BadgeCheck, FileText, BellRing, ShieldCheck, FlaskConical, FileSpreadsheet, Sparkles } from 'lucide-react';
 import LLCCostCalculator from '@/components/tools/LLCCostCalculator';
 
 export const metadata: Metadata = {
-  title: 'Free Business Tools — LLC Cost Calculator | Brand Vault',
+  title: 'Free Business Tools & PDF Converters — LLC Cost Calculator | Brand Vault',
   description:
-    'Free interactive tools for founders: the LLC true-cost calculator that exposes what "$0 formation" really costs, and more coming.',
+    'Free interactive tools for founders: PDF to Excel converter with 3 free conversions, LLC true-cost calculator, and EIN fee-scam checkers.',
 };
 
 const TOOL_CARDS = [
+  {
+    href: '/tools/pdf-to-excel',
+    icon: FileSpreadsheet,
+    title: 'PDF to Excel & Bank Statement Converter',
+    blurb: 'Extract bank statements & invoices into clean Excel (.xlsx) & QuickBooks CSV. 3 free conversions, then pay-per-use undercutting Adobe & DocuClipper.',
+    live: true,
+    highlight: true,
+    badgeText: '3 FREE • PAY-PER-USE',
+  },
+  {
+    href: '/tools/pain-point-builder',
+    icon: Sparkles,
+    title: 'On-Demand Pain-Point Tool Builder',
+    blurb: 'Type your exact problem or operational headache. The engine spits out a custom, functional interactive tool. 1 free use, then paywall.',
+    live: true,
+    highlight: true,
+    badgeText: '1 FREE • CUSTOM AI',
+  },
   {
     href: '/tools/ein',
     icon: BadgeCheck,
@@ -46,29 +64,37 @@ export default function ToolsPage() {
       <div className="space-y-4">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
           <Wrench className="w-3.5 h-3.5" />
-          <span>Free Tools</span>
+          <span>Founder &amp; Business Tools</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-black text-white tracking-tight">
-          Free tools that tell you the truth
+          Tools that do the work without bloated subscriptions
         </h1>
         <p className="text-base text-slate-300 leading-relaxed max-w-2xl">
-          The stuff formation services charge $50–$280/yr for — free here. No signup, no paywall,
-          no &quot;free*&quot; with an asterisk.
+          The stuff software services charge $20–$280/yr for — free or pay-per-use with zero recurring traps.
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {TOOL_CARDS.map((t) => (
           <Link
             key={t.title}
             href={t.live ? t.href : '/tools'}
-            className={`p-5 rounded-2xl border space-y-2 transition-colors ${
-              t.live
+            className={`p-5 rounded-2xl border space-y-2 transition-all ${
+              t.highlight
+                ? 'bg-gradient-to-br from-indigo-950/60 via-slate-900 to-emerald-950/40 border-indigo-500/50 hover:border-indigo-400 shadow-xl md:col-span-2'
+                : t.live
                 ? 'bg-slate-900/60 border-slate-800 hover:border-indigo-500/50'
                 : 'bg-slate-900/40 border-slate-800/60 opacity-70'
             }`}
           >
-            <t.icon className={`w-5 h-5 ${t.live ? 'text-indigo-400' : 'text-slate-500'}`} />
+            <div className="flex items-center justify-between">
+              <t.icon className={`w-5 h-5 ${t.highlight ? 'text-emerald-400' : t.live ? 'text-indigo-400' : 'text-slate-500'}`} />
+              {t.badgeText && (
+                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                  {t.badgeText}
+                </span>
+              )}
+            </div>
             <h3 className="text-sm font-bold text-white flex items-center gap-2">
               {t.title}
               {!t.live && (
@@ -79,7 +105,7 @@ export default function ToolsPage() {
             </h3>
             <p className="text-xs text-slate-400 leading-relaxed">{t.blurb}</p>
             {t.live && (
-              <span className="inline-flex items-center gap-1 text-xs font-semibold text-indigo-300">
+              <span className={`inline-flex items-center gap-1 text-xs font-semibold ${t.highlight ? 'text-emerald-300' : 'text-indigo-300'}`}>
                 Open tool <ArrowRight className="w-3.5 h-3.5" />
               </span>
             )}

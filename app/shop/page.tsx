@@ -191,6 +191,15 @@ export default function ShopPage() {
                 <Lock className="w-3 h-3 text-slate-500" />
                 <span>Instant Auto-Download • Stripe Live Checkout • 30-Day Money Back</span>
               </div>
+
+              <div className="text-center pt-2">
+                <Link
+                  href="/tools/pdf-to-excel"
+                  className="text-xs text-indigo-400 hover:text-indigo-300 font-medium inline-flex items-center gap-1 transition-colors"
+                >
+                  <span>Need an instant web conversion? Try the Web App (3 Free Uses) &rarr;</span>
+                </Link>
+              </div>
             </div>
           </div>
 
@@ -439,7 +448,7 @@ export default function ShopPage() {
           <div className="p-5 rounded-2xl bg-slate-900/60 border border-slate-800 space-y-2">
             <h3 className="font-bold text-white text-sm sm:text-base">What if I have an unusual bank statement format?</h3>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Every download includes our direct engineering support email (<code className="text-indigo-300 text-xs font-mono">support@aetherdynamics.net</code>) and customer support line. If you ever run into an unsupported regional bank layout, reach out and our team will provide a compatibility patch free of charge.
+              Every download includes our direct engineering support email (<code className="text-indigo-300 text-xs font-mono">kyle@aetherdynamics.net</code>) and customer support line. If you ever run into an unsupported regional bank layout, reach out and our team will provide a compatibility patch free of charge.
             </p>
           </div>
         </div>
@@ -448,7 +457,7 @@ export default function ShopPage() {
       {/* Footer Support Info */}
       <footer className="mt-auto py-8 border-t border-slate-800/80 text-center text-xs text-slate-500 space-y-2">
         <p>© 2026 Aether Dynamics &amp; BrandVault. All rights reserved. 100% offline local applications.</p>
-        <p>Support: <a href="mailto:support@aetherdynamics.net" className="text-indigo-400 underline">support@aetherdynamics.net</a> • Direct assistance available.</p>
+        <p>Support: <a href="mailto:kyle@aetherdynamics.net" className="text-indigo-400 underline">kyle@aetherdynamics.net</a> • Direct assistance available.</p>
       </footer>
     </div>
   );

@@ -55,6 +55,36 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* PDF to Excel Tool Spotlight Section */}
+      <section className="max-w-6xl mx-auto px-4 w-full py-3">
+        <div className="relative rounded-3xl bg-gradient-to-r from-indigo-950/70 via-slate-900 to-purple-950/70 border border-indigo-500/40 p-6 sm:p-8 shadow-xl overflow-hidden">
+          <div className="absolute top-0 right-0 w-80 h-80 bg-indigo-500/10 blur-3xl pointer-events-none" />
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-6 relative">
+            <div className="space-y-2 text-center lg:text-left">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+                <Sparkles className="w-3.5 h-3.5" />
+                <span>3 Free Conversions • Pay-Per-Use • Zero Monthly Subscriptions</span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                PDF to Excel &amp; Bank Statement Converter
+              </h2>
+              <p className="text-sm text-slate-300 max-w-2xl">
+                Convert messy bank statement PDFs and invoice tables into clean, formatted Excel (.xlsx) and QuickBooks CSV files in 0.2s. Undercuts Adobe and DocuClipper with zero recurring fees.
+              </p>
+            </div>
+            <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
+              <Link
+                href="/tools/pdf-to-excel"
+                className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-gradient-to-r from-indigo-500 via-indigo-600 to-purple-600 hover:from-indigo-600 hover:to-purple-700 text-white font-bold text-sm shadow-lg shadow-indigo-500/20 transition-all flex items-center justify-center gap-2 group"
+              >
+                <span>Convert PDF to Excel (3 Free)</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Software Shop Spotlight Section */}
       <section className="max-w-6xl mx-auto px-4 w-full py-6">
         <div className="relative rounded-3xl bg-gradient-to-r from-emerald-950/60 via-slate-900 to-indigo-950/60 border border-emerald-500/30 p-6 sm:p-8 shadow-xl overflow-hidden">

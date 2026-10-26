@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import { HeartHandshake } from 'lucide-react';
+import { HeartHandshake, Mail } from 'lucide-react';
 import GoFundMeWidget from '@/components/GoFundMeWidget';
 
 export const metadata: Metadata = {
@@ -34,6 +34,20 @@ export default function SupportPage() {
         Donations go through GoFundMe&apos;s secure platform. Sharing the fundraiser helps just as
         much.
       </p>
+
+      {/* Direct Contact Email */}
+      <div className="text-center pt-4 border-t border-slate-800/80">
+        <p className="text-xs text-slate-400 flex items-center justify-center gap-1.5">
+          <Mail className="w-3.5 h-3.5 text-indigo-400" />
+          <span>Direct Support &amp; Founder Email:</span>
+          <a
+            href="mailto:kyle@aetherdynamics.net"
+            className="text-indigo-400 hover:text-indigo-300 underline font-semibold transition-colors"
+          >
+            kyle@aetherdynamics.net
+          </a>
+        </p>
+      </div>
     </div>
   );
 }

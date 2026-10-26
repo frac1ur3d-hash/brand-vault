@@ -122,6 +122,14 @@ export default function RootLayout({
               <Link href="/" className="hover:text-white transition-colors">
                 Brand Clearance
               </Link>
+              <Link href="/tools/pdf-to-excel" className="hover:text-white transition-colors flex items-center gap-1.5 text-indigo-300 font-semibold">
+                <Sparkles className="w-3.5 h-3.5 text-indigo-400" />
+                <span>PDF to Excel</span>
+                <span className="px-1.5 py-0.5 rounded text-[10px] bg-indigo-500/20 text-indigo-300 font-bold border border-indigo-500/30">3 FREE</span>
+              </Link>
+              <Link href="/tools" className="hover:text-white transition-colors">
+                Tools
+              </Link>
               <Link href="/shop" className="hover:text-white transition-colors flex items-center gap-1.5 text-emerald-400 font-semibold">
                 <ShoppingBag className="w-4 h-4 text-emerald-400" />
                 <span>Software Shop</span>
@@ -224,6 +232,12 @@ export default function RootLayout({
               <div className="space-y-2 text-xs">
                 <div className="font-bold text-white uppercase tracking-wider">Software &amp; Tools</div>
                 <ul className="space-y-1.5 text-slate-400">
+                  <li>
+                    <Link href="/tools/pdf-to-excel" className="text-indigo-400 hover:text-indigo-300 font-semibold transition-colors flex items-center gap-1">
+                      <span>PDF to Excel Converter</span>
+                      <span className="px-1 py-0.2 rounded text-[9px] bg-indigo-500/20 text-indigo-300">3 FREE</span>
+                    </Link>
+                  </li>
                   <li>
                     <Link href="/shop" className="text-emerald-400 hover:text-emerald-300 font-semibold transition-colors flex items-center gap-1">
                       <span>Software Shop</span>
