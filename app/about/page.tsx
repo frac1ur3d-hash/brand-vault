@@ -4,8 +4,9 @@ import { Metadata } from 'next';
 import { ShieldCheck, Globe, Building2, Zap, ArrowRight, Info } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'About Us | Brand Vault',
+  title: 'About Us',
   description: 'Learn about Brand Vault - the developer & founder tool for unified DNS, social handle, and 50-state LLC availability search.',
+  alternates: { canonical: '/about' },
 };
 
 export default function AboutPage() {

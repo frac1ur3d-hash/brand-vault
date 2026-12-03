@@ -3,9 +3,11 @@ import { HeartHandshake, Mail } from 'lucide-react';
 import GoFundMeWidget from '@/components/GoFundMeWidget';
 
 export const metadata: Metadata = {
-  title: 'Support the Come-Up | Brand Vault',
+  title: 'Support the Come-Up',
   description:
     "Help Kyle and his mom get back on their feet — keep a roof over their heads while the businesses he's building start to pay.",
+  alternates: { canonical: '/support' },
+  robots: { index: false, follow: true },
 };
 
 export default function SupportPage() {

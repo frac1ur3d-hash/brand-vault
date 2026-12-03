@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { TAILOR_BRANDS_TRACKING_URL } from '@/lib/affiliates';
 
 export const metadata: Metadata = {
-  title: 'Taking you to Tailor Brands… | Brand Vault',
+  title: 'Taking you to Tailor Brands…',
   description: 'Redirecting you to complete your LLC formation.',
   robots: { index: false, follow: false },
 };

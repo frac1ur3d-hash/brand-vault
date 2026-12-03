@@ -65,6 +65,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: 'CxMu0FMHjPvyl8xUK3WSudTN3HZw8Ic2Oo4V9Epb3yk',
+  },
 };
 
 export default function RootLayout({
@@ -275,9 +278,15 @@ export default function RootLayout({
                     </Link>
                   </li>
                   <li>
-                    <Link href="/knottyroot" className="hover:text-indigo-400 transition-colors">
-                      KnottyRoot Initiative
-                    </Link>
+                    <a
+                      href="https://knottyroots.org"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:text-indigo-400 transition-colors inline-flex items-center gap-1"
+                    >
+                      <span>KnottyRoots Initiative</span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
                   </li>
                   <li>
                     <a

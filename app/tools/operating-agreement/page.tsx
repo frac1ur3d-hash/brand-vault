@@ -4,9 +4,10 @@ import { ArrowRight } from 'lucide-react';
 import OAExplainer from '@/components/tools/OAExplainer';
 
 export const metadata: Metadata = {
-  title: 'Operating Agreement in Plain English — Free | Brand Vault',
+  title: 'Operating Agreement in Plain English — Free',
   description:
     'Formation services charge $35–$149 for an operating agreement. Understand every clause in plain English before you sign — free.',
+  alternates: { canonical: '/tools/operating-agreement' },
 };
 
 export default function OAPage() {

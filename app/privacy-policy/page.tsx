@@ -3,8 +3,9 @@ import { Metadata } from 'next';
 import { Shield, Lock, Eye, FileCheck } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Brand Vault',
+  title: 'Privacy Policy',
   description: 'Privacy Policy and Cookie Notice for Brand Vault - detailing data collection, Google AdSense, analytics, and affiliate tracking.',
+  alternates: { canonical: '/privacy-policy' },
 };
 
 export default function PrivacyPolicyPage() {

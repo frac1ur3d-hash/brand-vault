@@ -1,0 +1,20 @@
+# Brand Vault (aetherdynamics.net)
+
+> Unified startup brand clearance engine, bank statement PDF-to-Excel/QuickBooks converter, and offline air-gapped financial utilities for founders, accountants, and small businesses.
+
+## Core Tools & Products
+- [Brand & Domain + 50-State LLC Availability Checker](https://www.aetherdynamics.net/): Live DNS/DoH domain availability, social handle checks, and links to all 50 US Secretary of State business entity registries.
+- [PDF to Excel & Bank Statement Converter](https://www.aetherdynamics.net/tools/pdf-to-excel): Extract Chase, Bank of America, Wells Fargo, Citibank, Mercury, and credit card PDFs into formatted `.xlsx` and QuickBooks CSV. 3 free conversions, then pay-per-use ($2.99 / $6.99 / $19.99 lifetime).
+- [Bank Statement Converter Guides](https://www.aetherdynamics.net/convert/chase-bank-statement-to-excel): Dedicated bank-specific statement-to-Excel and QuickBooks conversion tools.
+- [BrandVault Software Store](https://www.aetherdynamics.net/shop):
+  - **StatementVault v1.0** ($67 one-time): Offline standalone desktop bank & credit card statement converter with mathematical balance proof (`Opening + Deposits - Withdrawals == Ending Balance`).
+  - **ReconVault v1.0** ($47 one-time): Offline B2B invoice and bulk CSV reconciliation engine with penny-accurate integer math and SHA-256 audit journals.
+  - **Air-Gap Concierge** ($297/mo): Dedicated systems engineering retainer for bespoke offline tooling.
+- [On-Demand Pain-Point Tool Builder](https://www.aetherdynamics.net/tools/pain-point-builder): Generate custom single-purpose interactive business calculators and text utilities on demand.
+- [Free Founder Tools](https://www.aetherdynamics.net/tools): LLC True-Cost Calculator, EIN Walkthrough, Operating Agreement Explainer, Registered Agent Quiz, and LLC Compliance Deadline Tracker.
+- [50-State LLC Search Directory](https://www.aetherdynamics.net/llc-search/delaware): State-by-state statutory fees, turnaround times, naming rules, and direct Secretary of State portals.
+- [Business Forms Library](https://www.aetherdynamics.net/forms): Breakdowns of Articles of Organization, Operating Agreements, EINs, and corporate formation documents.
+- [Founder Blog](https://www.aetherdynamics.net/blog): Practical guides on LLC costs by state, fintech tools, and bootstrapping from scratch.
+
+## Contact
+- Support & Engineering: kyle@aetherdynamics.net

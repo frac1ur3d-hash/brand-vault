@@ -1,8 +1,8 @@
 import React from 'react';
 import Link from 'next/link';
+import { Metadata } from 'next';
 import UnifiedBrandChecker from '@/components/UnifiedBrandChecker';
 import FeedbackWidget from '@/components/FeedbackWidget';
-import AdBanner from '@/components/AdBanner';
 import statesData from '@/data/states.json';
 import {
   Globe,
@@ -20,11 +20,39 @@ import {
 
 const TOP_STATE_SLUGS = ['delaware', 'wyoming', 'nevada', 'florida', 'texas', 'california'];
 
+export const metadata: Metadata = {
+  alternates: {
+    canonical: '/',
+  },
+};
+
 export default function HomePage() {
   const topStates = statesData.filter((s) => TOP_STATE_SLUGS.includes(s.slug));
+  const orgJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'Brand Vault (Aether Dynamics)',
+    url: 'https://www.aetherdynamics.net',
+    email: 'kyle@aetherdynamics.net',
+    sameAs: ['https://www.aetherdynamics.net/shop', 'https://www.aetherdynamics.net/tools/pdf-to-excel'],
+  };
+  const webSiteJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'Brand Vault',
+    url: 'https://www.aetherdynamics.net',
+  };
 
   return (
     <div className="flex flex-col min-h-screen">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteJsonLd) }}
+      />
       {/* Hero Section */}
       <section className="relative pt-12 pb-16 overflow-hidden">
         {/* Background ambient glow */}
@@ -114,11 +142,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* Ad slot */}
-      <div className="max-w-5xl mx-auto px-4 w-full">
-        <AdBanner slot="1000364625" label="Sponsored Partner" />
-      </div>
 
       {/* Feature Highlights Grid */}
       <section className="py-16 border-t border-slate-800/80 bg-slate-900/30">

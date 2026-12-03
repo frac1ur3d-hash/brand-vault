@@ -3,8 +3,9 @@ import { Metadata } from 'next';
 import { Scale, AlertTriangle, ShieldCheck } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service & Legal Disclaimer | Brand Vault',
+  title: 'Terms of Service & Legal Disclaimer',
   description: 'Terms of Service, non-legal advice disclaimer, and use guidelines for Brand Vault.',
+  alternates: { canonical: '/terms' },
 };
 
 export default function TermsPage() {

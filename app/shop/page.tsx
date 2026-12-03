@@ -114,6 +114,75 @@ export default function ShopPage() {
 
       {/* Main Catalog: 2 Flagship Desktop Applications */}
       <section className="py-8 max-w-6xl mx-auto px-4 w-full space-y-12">
+        {/* Live Product Proof & Free Browser Trial Strip */}
+        <div className="rounded-3xl bg-slate-900/75 border border-indigo-500/30 p-6 sm:p-8 space-y-5 shadow-xl">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div className="space-y-1">
+              <div className="text-xs font-bold uppercase tracking-wider text-indigo-400">
+                Try Before You Buy • Live Output Preview
+              </div>
+              <h2 className="text-xl sm:text-2xl font-bold text-white">
+                See the Exact QuickBooks CSV &amp; Reconciliation Proof Before Spending $1
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-300">
+                Want to test your real statement first? Run 3 free conversions in our browser tool, then buy the offline desktop edition when you need 100% local air-gapped storage.
+              </p>
+            </div>
+            <Link
+              href="/tools/pdf-to-excel"
+              className="shrink-0 px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition-colors"
+            >
+              <FileSpreadsheet className="w-4 h-4" />
+              <span>Test Your PDF Free (3 Uses)</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+
+          <div className="overflow-x-auto rounded-2xl border border-slate-800 bg-slate-950/90">
+            <table className="w-full text-left text-xs font-mono">
+              <thead className="bg-slate-900/90 text-slate-400 border-b border-slate-800">
+                <tr>
+                  <th className="py-2.5 px-4">Date</th>
+                  <th className="py-2.5 px-4">Description</th>
+                  <th className="py-2.5 px-4 text-right">Debit</th>
+                  <th className="py-2.5 px-4 text-right">Credit</th>
+                  <th className="py-2.5 px-4 text-right">Balance</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-800/70 text-slate-200">
+                <tr>
+                  <td className="py-2 px-4 text-slate-400">10/02/2026</td>
+                  <td className="py-2 px-4">CLIENT WIRE DIRECT DEP STRIPE PAYOUT</td>
+                  <td className="py-2 px-4 text-right text-slate-500">$0.00</td>
+                  <td className="py-2 px-4 text-right text-emerald-400">+$6,500.00</td>
+                  <td className="py-2 px-4 text-right">$10,750.00</td>
+                </tr>
+                <tr>
+                  <td className="py-2 px-4 text-slate-400">10/05/2026</td>
+                  <td className="py-2 px-4">CHECK #1042 OFFICE RENT</td>
+                  <td className="py-2 px-4 text-right text-rose-400">-$1,500.00</td>
+                  <td className="py-2 px-4 text-right text-slate-500">$0.00</td>
+                  <td className="py-2 px-4 text-right">$9,250.00</td>
+                </tr>
+                <tr>
+                  <td className="py-2 px-4 text-slate-400">10/08/2026</td>
+                  <td className="py-2 px-4">GUSTO PAYROLL TAX DEBIT</td>
+                  <td className="py-2 px-4 text-right text-rose-400">-$1,790.15</td>
+                  <td className="py-2 px-4 text-right text-slate-500">$0.00</td>
+                  <td className="py-2 px-4 text-right">$7,459.85</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-emerald-400">
+            <span>AUDIT RESULT: Opening ($4,250.00) + Credits ($6,500.00) - Debits ($3,290.15) == Ending ($7,459.85)</span>
+            <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 font-bold">
+              0¢ DISCREPANCY • SHA-256 VERIFIED
+            </span>
+          </div>
+        </div>
+
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
           
           {/* PRODUCT 1: StatementVault */}
@@ -149,7 +218,7 @@ export default function ShopPage() {
               <div className="space-y-2.5 text-xs text-slate-200">
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                  <span><strong>1-Click Drag &amp; Drop:</strong> Drop any bank PDF or text export. Instant visual table.</span>
+                  <span><strong>1-Click Drag &amp; Drop + Paste Fallback:</strong> Drop text-based bank PDFs/CSVs or paste directly from your PDF viewer.</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />

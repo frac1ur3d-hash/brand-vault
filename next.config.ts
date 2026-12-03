@@ -1,12 +1,24 @@
 import type { NextConfig } from "next";
-import { TAILOR_BRANDS_TRACKING_URL } from "./lib/affiliates";
+
+// Keep in sync with TAILOR_BRANDS_TRACKING_URL in lib/affiliates.ts
+const TAILOR_BRANDS_TRACKING_URL =
+  "https://tailorbrands.go2cloud.org/aff_c?offer_id=90&aff_id=10182";
 
 const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  outputFileTracingIncludes: {
+    "/api/download": ["./private-downloads/**/*"],
+  },
   async redirects() {
     return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "aetherdynamics.net" }],
+        destination: "https://www.aetherdynamics.net/:path*",
+        permanent: true,
+      },
       {
         source: "/go/tailorbrands",
         destination: TAILOR_BRANDS_TRACKING_URL,
@@ -21,36 +33,6 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
-  },
-  async headers() {
-    return [
-      {
-        source: "/downloads/recon-vault-v1.0.zip",
-        headers: [
-          {
-            key: "Content-Disposition",
-            value: "attachment; filename=\"recon-vault-v1.0.zip\"",
-          },
-          {
-            key: "Content-Type",
-            value: "application/zip",
-          },
-        ],
-      },
-      {
-        source: "/downloads/statement-vault-v1.0.zip",
-        headers: [
-          {
-            key: "Content-Disposition",
-            value: "attachment; filename=\"statement-vault-v1.0.zip\"",
-          },
-          {
-            key: "Content-Type",
-            value: "application/zip",
-          },
-        ],
-      },
-    ];
   },
 };
 

@@ -4,9 +4,10 @@ import { ArrowRight } from 'lucide-react';
 import ComplianceTracker from '@/components/tools/ComplianceTracker';
 
 export const metadata: Metadata = {
-  title: 'Free LLC Compliance Deadline Tracker | Brand Vault',
+  title: 'Free LLC Compliance Deadline Tracker',
   description:
     'The $199/yr "Worry-Free Compliance" killer: your state\'s annual report deadlines, fees, late penalties, and calendar reminders — free, no signup.',
+  alternates: { canonical: '/tools/compliance' },
 };
 
 export default function CompliancePage() {

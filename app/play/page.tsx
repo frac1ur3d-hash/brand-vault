@@ -3,9 +3,10 @@ import { Metadata } from 'next';
 import { Gamepad2, ArrowRight, ExternalLink } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Play Rain Blade — Free 8-Bit Game | Brand Vault',
+  title: 'Play Rain Blade — Free 8-Bit Game',
   description:
     'Bored? Play Portland Protocol: Rain Blade — a free 8-bit cyber hack & slash ARPG by Kyle Alexander McLeod. Right here in your browser.',
+  alternates: { canonical: '/play' },
 };
 
 const GAME_URL = 'https://portland-rain-blade.netlify.app/rain-blade.html';

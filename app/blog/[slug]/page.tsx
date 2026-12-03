@@ -15,10 +15,17 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const post = getPost(slug);
-  if (!post) return { title: 'Not found | Brand Vault' };
+  if (!post) return { title: 'Not found' };
   return {
-    title: `${post.title} | ${BLOG_BRAND}`,
+    title: `${post.title} — ${BLOG_BRAND}`,
     description: post.excerpt,
+    alternates: { canonical: `/blog/${post.slug}` },
+    openGraph: {
+      title: post.title,
+      description: post.excerpt,
+      url: `https://www.aetherdynamics.net/blog/${post.slug}`,
+      type: 'article',
+    },
   };
 }
 
@@ -31,8 +38,31 @@ export default async function BlogPostPage({
   const post = getPost(slug);
   if (!post) notFound();
 
+  const articleJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: post.title,
+    description: post.excerpt,
+    datePublished: post.date,
+    author: {
+      '@type': 'Organization',
+      name: 'Brand Vault',
+      url: 'https://www.aetherdynamics.net',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'Brand Vault',
+      url: 'https://www.aetherdynamics.net',
+    },
+    mainEntityOfPage: `https://www.aetherdynamics.net/blog/${post.slug}`,
+  };
+
   return (
     <div className="min-h-screen py-12 px-4 max-w-3xl mx-auto space-y-8">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
       <Link
         href="/blog"
         className="inline-flex items-center gap-1.5 text-sm text-slate-400 hover:text-indigo-300 transition-colors"

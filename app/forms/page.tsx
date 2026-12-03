@@ -17,9 +17,10 @@ import {
 } from '@/lib/affiliates';
 
 export const metadata: Metadata = {
-  title: 'Business Forms Library | Brand Vault',
+  title: 'Business Forms Library',
   description:
     'The basic paperwork you typically need to start an LLC, corporation, sole proprietorship, or partnership — Articles of Organization, Operating Agreements, EIN applications, and more.',
+  alternates: { canonical: '/forms' },
 };
 
 type FormEntry = {

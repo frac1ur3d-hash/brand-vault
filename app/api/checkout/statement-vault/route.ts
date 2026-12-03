@@ -13,7 +13,7 @@ export async function POST(req: NextRequest) {
     });
 
     // Detect site origin dynamically
-    const origin = req.headers.get('origin') || process.env.NEXT_PUBLIC_BASE_URL || 'https://aetherdynamics.net';
+    const origin = req.headers.get('origin') || process.env.NEXT_PUBLIC_BASE_URL || 'https://www.aetherdynamics.net';
 
     const session = await stripe.checkout.sessions.create({
       line_items: [
@@ -23,6 +23,9 @@ export async function POST(req: NextRequest) {
         },
       ],
       mode: 'payment',
+      metadata: {
+        product: 'statement-vault',
+      },
       success_url: `${origin}/shop/success?product=statement-vault&session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${origin}/shop`,
     });

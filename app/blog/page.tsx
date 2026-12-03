@@ -4,9 +4,10 @@ import { Newspaper, ArrowRight, Clock, Tag } from 'lucide-react';
 import { BLOG_BRAND, BLOG_TAGLINE, getAllPosts } from '@/lib/blog-posts';
 
 export const metadata: Metadata = {
-  title: `${BLOG_BRAND} — From the Ground Up | Brand Vault`,
+  title: `${BLOG_BRAND} — From the Ground Up`,
   description:
     'Building a real business from nothing: what is hot, what is not, what things cost, and what the fine print says. Documented live.',
+  alternates: { canonical: '/blog' },
 };
 
 export default function BlogIndexPage() {

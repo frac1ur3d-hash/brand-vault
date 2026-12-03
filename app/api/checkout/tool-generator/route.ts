@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import Stripe from 'stripe';
 
-export const TOOL_GEN_TIERS = {
+const TOOL_GEN_TIERS = {
   single: {
     name: 'Custom Tool Generator — Single Tool Unlock',
     description: '1 Fully Functional Custom Micro-Tool • Instant Access',
@@ -37,7 +37,7 @@ export async function POST(req: NextRequest) {
     const tierKey = (body.tier in TOOL_GEN_TIERS) ? (body.tier as keyof typeof TOOL_GEN_TIERS) : 'pack_10';
     const tierData = TOOL_GEN_TIERS[tierKey];
 
-    const origin = req.headers.get('origin') || process.env.NEXT_PUBLIC_BASE_URL || 'https://aetherdynamics.net';
+    const origin = req.headers.get('origin') || process.env.NEXT_PUBLIC_BASE_URL || 'https://www.aetherdynamics.net';
 
     const session = await stripe.checkout.sessions.create({
       line_items: [

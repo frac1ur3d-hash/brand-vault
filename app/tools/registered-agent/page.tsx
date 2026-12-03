@@ -4,9 +4,10 @@ import { ArrowRight } from 'lucide-react';
 import AgentQuiz from '@/components/tools/AgentQuiz';
 
 export const metadata: Metadata = {
-  title: 'Can I Be My Own Registered Agent? — Free Quiz | Brand Vault',
+  title: 'Can I Be My Own Registered Agent? — Free Quiz',
   description:
     'Services charge $125–$299/yr to be your registered agent. Take the 60-second quiz to find out if you can legally do it yourself for free.',
+  alternates: { canonical: '/tools/registered-agent' },
 };
 
 export default function AgentPage() {

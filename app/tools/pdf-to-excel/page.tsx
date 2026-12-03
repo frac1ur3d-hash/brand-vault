@@ -858,6 +858,34 @@ export default function PdfToExcelPage() {
           </div>
         </div>
       )}
+
+      {/* Bank-Specific Converter Guides (Internal SEO Linking) */}
+      <section className="max-w-6xl mx-auto px-4 pb-12 w-full">
+        <div className="p-6 rounded-2xl bg-slate-900/50 border border-slate-800 space-y-3">
+          <div className="text-xs font-bold uppercase tracking-wider text-slate-400">
+            Supported Bank &amp; Credit Card Statement Guides
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {[
+              { href: '/convert/chase-bank-statement-to-excel', label: 'Chase PDF to Excel' },
+              { href: '/convert/bank-of-america-pdf-to-csv', label: 'Bank of America PDF to CSV' },
+              { href: '/convert/wells-fargo-statement-to-excel', label: 'Wells Fargo PDF to Excel' },
+              { href: '/convert/citibank-statement-to-quickbooks', label: 'Citibank to QuickBooks' },
+              { href: '/convert/capital-one-statement-to-csv', label: 'Capital One PDF to CSV' },
+              { href: '/convert/mercury-statement-to-excel', label: 'Mercury Bank PDF to Excel' },
+              { href: '/convert/amex-statement-to-csv', label: 'Amex Statement to CSV' },
+            ].map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="px-3 py-1.5 rounded-lg bg-slate-800/70 hover:bg-indigo-900/40 border border-slate-700/60 text-xs text-slate-200 hover:text-indigo-300 transition-colors"
+              >
+                {item.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

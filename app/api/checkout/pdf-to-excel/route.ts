@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import Stripe from 'stripe';
 
-export const PDF_PRICING_TIERS = {
+const PDF_PRICING_TIERS = {
   micro_10: {
     name: 'PDF to Excel — 10 Conversion Pack',
     description: '10 High-Precision Conversions • Never Expires • Zero Recurring Fees',
@@ -25,7 +25,7 @@ export const PDF_PRICING_TIERS = {
   },
 } as const;
 
-export type TierKey = keyof typeof PDF_PRICING_TIERS;
+type TierKey = keyof typeof PDF_PRICING_TIERS;
 
 export async function POST(req: NextRequest) {
   try {
@@ -43,7 +43,7 @@ export async function POST(req: NextRequest) {
     const tierData = PDF_PRICING_TIERS[tier];
     const customerEmail = body.customerEmail ? String(body.customerEmail).trim() : undefined;
 
-    const origin = req.headers.get('origin') || process.env.NEXT_PUBLIC_BASE_URL || 'https://aetherdynamics.net';
+    const origin = req.headers.get('origin') || process.env.NEXT_PUBLIC_BASE_URL || 'https://www.aetherdynamics.net';
 
     const sessionParams: Stripe.Checkout.SessionCreateParams = {
       line_items: [

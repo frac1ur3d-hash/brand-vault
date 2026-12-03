@@ -4,9 +4,10 @@ import { Wrench, ArrowRight, Calculator, BadgeCheck, FileText, BellRing, ShieldC
 import LLCCostCalculator from '@/components/tools/LLCCostCalculator';
 
 export const metadata: Metadata = {
-  title: 'Free Business Tools & PDF Converters — LLC Cost Calculator | Brand Vault',
+  title: 'Free Business Tools & PDF Converters — LLC Cost Calculator',
   description:
     'Free interactive tools for founders: PDF to Excel converter with 3 free conversions, LLC true-cost calculator, and EIN fee-scam checkers.',
+  alternates: { canonical: '/tools' },
 };
 
 const TOOL_CARDS = [

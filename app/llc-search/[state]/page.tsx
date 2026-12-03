@@ -38,12 +38,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!state) {
     return {
-      title: 'State LLC Search & Entity Availability | Brand Vault',
+      title: 'State LLC Search & Entity Availability',
     };
   }
 
   return {
-    title: `${state.name} LLC Name Search & Entity Availability (${state.filingFee} Fee) | Brand Vault`,
+    title: `${state.name} LLC Name Search & Entity Availability (${state.filingFee} Fee)`,
     description: `Official ${state.name} LLC name search, business entity registry links, ${state.agencyName} filing fees (${state.filingFee}), turnaround times (${state.turnaroundTime}), and naming requirements.`,
     alternates: {
       canonical: `https://www.aetherdynamics.net/llc-search/${state.slug}`,

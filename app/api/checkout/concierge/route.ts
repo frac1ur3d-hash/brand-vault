@@ -13,7 +13,7 @@ export async function POST(req: NextRequest) {
     });
 
     // Detect site origin dynamically
-    const origin = req.headers.get('origin') || process.env.NEXT_PUBLIC_BASE_URL || 'https://aetherdynamics.net';
+    const origin = req.headers.get('origin') || process.env.NEXT_PUBLIC_BASE_URL || 'https://www.aetherdynamics.net';
 
     const session = await stripe.checkout.sessions.create({
       line_items: [
@@ -23,7 +23,10 @@ export async function POST(req: NextRequest) {
         },
       ],
       mode: 'subscription',
-      success_url: `${origin}/shop/success?plan=concierge&session_id={CHECKOUT_SESSION_ID}`,
+      metadata: {
+        product: 'concierge',
+      },
+      success_url: `${origin}/shop/success?product=concierge&session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${origin}/shop`,
     });
 

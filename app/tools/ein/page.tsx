@@ -4,9 +4,10 @@ import { ArrowRight } from 'lucide-react';
 import EINWalkthrough from '@/components/tools/EINWalkthrough';
 
 export const metadata: Metadata = {
-  title: 'Free EIN Walkthrough — Never Pay for an EIN | Brand Vault',
+  title: 'Free EIN Walkthrough — Never Pay for an EIN',
   description:
     'Formation services charge $50–$99 to file your EIN. The IRS gives it away free. Step-by-step walkthrough plus a fee-scam checker.',
+  alternates: { canonical: '/tools/ein' },
 };
 
 export default function EINPage() {
